@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', serif;
+}
+
+body{
+    background-image: url("images/brown.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #fff;
+    border-radius: 15px;
+    margin: 15px;
+    border: 3px solid;
+    border-image: linear-gradient(
+        90deg,
+        #d4af37,
+        #ffd700,
+        #c5a028,
+        #ffd700
+    ) 1;
+}
+
+#logo{
+    color: #c5a028;
+    font-weight: bold;
+}
+
+#menu a{
+    text-decoration: none;
+    margin-left: 25px;
+    color: #c5a028;
+}
+#menu a:hover{
+    color: #eba100;
+}
+
+#about{
+    
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.about-box{
+    
+    background: rgba(255, 255, 255, 0.15); /* şeffaf */
+    backdrop-filter: blur(10px); /* blur efekti */
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 900px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.about-box img{
+    width: 250px;
+    border-radius: 20px;
+}
+
+.about-text h1{
+    color: #7a4b00;
+    margin-bottom: 15px;
+}
+
+.about-text p{
+    color: #4b2e00;
+    margin-bottom: 10px;
+}
+#back-btn{
+    margin: 10px 30px;
+    
+}
+
+#back-btn a{
+    
+    text-decoration: none;
+    color: #fff;
+     background: rgba(253, 255, 145, 0.15); /* şeffaf */
+    backdrop-filter: blur(10px); /* blur efekti */
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(197, 211, 0, 0.2);
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#back-btn a:hover{
+    background-color: #a8871f;
+} 
+ @media (max-width:700px){
+    header{
+        gap: 10px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-box{
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', serif;
+}
+
+body{
+    background-image: url("images/brown.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #fff;
+    border-radius: 15px;
+    margin: 15px;
+    border: 3px solid;
+    border-image: linear-gradient(
+        90deg,
+        #d4af37,
+        #ffd700,
+        #c5a028,
+        #ffd700
+    ) 1;
+}
+
+#logo{
+    color: #c5a028;
+    font-weight: bold;
+}
+
+#menu a{
+    text-decoration: none;
+    margin-left: 25px;
+    color: #c5a028;
+}
+#menu a:hover{
+    color: #eba100;
+}
+
+
+#contact{
+    max-width: 600px;
+    margin: 60px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+     background: rgba(255, 255, 255, 0.15); /* şeffaf */
+    backdrop-filter: blur(10px); /* blur efekti */
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+#contact h1{
+    color: #7a4b00;
+    margin-bottom: 10px;
+}
+
+#contact p{
+    margin-bottom: 25px;
+    color: #4b2e00;
+}
+
+
+form input,
+form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+form textarea{
+    height: 120px;
+    resize: none;
+}
+
+form button{
+    background-color: #c5a028;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover{
+    background-color: #a8871f;
+}
+#back-btn{
+    margin: 10px 30px;
+}
+
+#back-btn a{
+    
+    text-decoration: none;
+    color: #fff;
+     background: rgba(253, 255, 145, 0.15); /* şeffaf */
+    backdrop-filter: blur(10px); /* blur efekti */
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(197, 211, 0, 0.2);
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#back-btn a:hover{
+    background-color: #a8871f;
+}
